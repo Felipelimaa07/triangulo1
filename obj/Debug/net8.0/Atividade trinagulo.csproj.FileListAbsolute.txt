@@ -1,0 +1,14 @@
+C:\Users\452314624\Documents\Atividade trinagulo\bin\Debug\net8.0\Atividade trinagulo.exe
+C:\Users\452314624\Documents\Atividade trinagulo\bin\Debug\net8.0\Atividade trinagulo.deps.json
+C:\Users\452314624\Documents\Atividade trinagulo\bin\Debug\net8.0\Atividade trinagulo.runtimeconfig.json
+C:\Users\452314624\Documents\Atividade trinagulo\bin\Debug\net8.0\Atividade trinagulo.dll
+C:\Users\452314624\Documents\Atividade trinagulo\bin\Debug\net8.0\Atividade trinagulo.pdb
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\Atividade trinagulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\Atividade trinagulo.AssemblyInfoInputs.cache
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\Atividade trinagulo.AssemblyInfo.cs
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\Atividade trinagulo.csproj.CoreCompileInputs.cache
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\Atividade trinagulo.dll
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\refint\Atividade trinagulo.dll
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\Atividade trinagulo.pdb
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\Atividade trinagulo.genruntimeconfig.cache
+C:\Users\452314624\Documents\Atividade trinagulo\obj\Debug\net8.0\ref\Atividade trinagulo.dll
